@@ -1,3 +1,20 @@
+<div align="center">
+
+# Complete Web3 Bootcamp
+
+**Smart contract developer bootcamp materials.**
+
+<img alt="topic" src="https://img.shields.io/badge/topic-web3-064e3b?style=flat-square">
+<img alt="maintainer" src="https://img.shields.io/badge/maintainer-Dea%20Saka%20Kurnia%20Putra-0f766e?style=flat-square">
+<img alt="stars" src="https://img.shields.io/github/stars/DSKPutra/Complete-Web3-Bootcamp?style=flat-square&color=facc15">
+<img alt="last commit" src="https://img.shields.io/github/last-commit/DSKPutra/Complete-Web3-Bootcamp?style=flat-square">
+
+Maintained by [Dea Saka Kurnia Putra](https://github.com/DSKPutra) - AI Security & Blockchain - [PutraTalks](https://putratalks.vercel.app/)
+
+</div>
+
+---
+
 # Smart Contract Developer Bootcamp (Turkish)
 
 
